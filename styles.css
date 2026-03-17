@@ -6,25 +6,25 @@
 
    :root {
      /* Color Palette */
-     --primary-color: #1E3A8A;      /* Deep Sapphire */
-     --secondary-color: #3B82F6;    /* Bright Blue */
-     --accent-color: #60A5FA;       /* Soft Light Blue */
-     --text-main: #0F172A;          /* Slate Dark Text */
-     --text-light: #64748B;         /* Slate Gray */
+     --primary-color: #0A192F;      /* Luxury Deep Navy */
+     --secondary-color: #C5A059;    /* Premium Gold */
+     --accent-color: #D4AF37;       /* Bright Gold */
+     --text-main: #1F2937;          /* Dark Charcoal Text */
+     --text-light: #4B5563;         /* Medium Gray */
      --bg-color: #F8FAFC;           /* Off-white background */
      --white: #FFFFFF;
-     --bg-dark: #0B1120;
+     --bg-dark: #030816;
      
      /* Gradients */
-     --gradient-primary: linear-gradient(135deg, #1E3A8A 0%, #3B82F6 100%);
-     --gradient-accent: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+     --gradient-primary: linear-gradient(135deg, #C5A059 0%, #D4AF37 100%);
+     --gradient-accent: linear-gradient(135deg, #0A192F 0%, #17365D 100%);
    
      /* Shadows */
      --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.04);
      --shadow-md: 0 10px 20px rgba(0, 0, 0, 0.06);
      --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.08);
-     --shadow-blue: 0 15px 30px rgba(59, 130, 246, 0.25);
-     --shadow-glow: 0 0 40px rgba(59, 130, 246, 0.15);
+     --shadow-blue: 0 15px 30px rgba(197, 160, 89, 0.25);
+     --shadow-glow: 0 0 40px rgba(212, 175, 55, 0.15);
    
      /* Layout & Spacing */
      --br-sm: 8px;
@@ -87,9 +87,9 @@
      font-family: 'Inter', sans-serif;
    }
    .btn-primary { background: var(--gradient-primary); color: var(--white); box-shadow: var(--shadow-blue); }
-   .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 20px 30px -5px rgba(30, 58, 138, 0.35); }
-   .btn-secondary { background: rgba(59, 130, 246, 0.1); color: var(--primary-color); font-weight: 600; }
-   .btn-secondary:hover { background: rgba(59, 130, 246, 0.2); transform: translateY(-3px); }
+   .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 20px 30px -5px rgba(197, 160, 89, 0.35); }
+   .btn-secondary { background: rgba(197, 160, 89, 0.1); color: var(--primary-color); font-weight: 600; }
+   .btn-secondary:hover { background: rgba(197, 160, 89, 0.2); transform: translateY(-3px); }
    .btn-lg { padding: 1.125rem 2.5rem; font-size: 1.125rem; }
    .btn-full { width: 100%; }
    
@@ -100,15 +100,15 @@
    .navbar {
      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
      padding: 1.5rem 0;
-     background: rgba(248, 250, 252, 0.7);
+     background: rgba(226, 232, 240, 0.85); /* Light gray transparent */
      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
      border-bottom: 1px solid rgba(255, 255, 255, 0.5);
      transition: all var(--transition-normal);
    }
    .navbar.scrolled {
      padding: 1rem 0;
-     background: rgba(255, 255, 255, 0.95);
-     box-shadow: var(--shadow-sm); border-bottom: 1px solid rgba(0,0,0,0.03);
+     background: rgba(243, 244, 246, 0.98); /* Solid light gray */
+     box-shadow: var(--shadow-sm); border-bottom: 1px solid rgba(0,0,0,0.05);
    }
    .nav-container { display: flex; align-items: center; justify-content: space-between; }
    
@@ -142,23 +142,27 @@
    
    .hero {
      position: relative; min-height: 100vh; display: flex; align-items: center;
-     padding-top: 6rem; overflow: hidden; background: var(--white);
+     padding-top: 6rem; overflow: hidden; 
+     background: url('images/hero_bg_meeting.png') center/cover no-repeat;
+   }
+   .hero::before {
+     content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+     background: linear-gradient(135deg, rgba(10, 25, 47, 0.85) 0%, rgba(10, 25, 47, 0.6) 100%);
+     z-index: 0;
    }
    .hero-bg-shapes {
-     position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0;
-     background: radial-gradient(circle at 100% 0%, rgba(59, 130, 246, 0.1) 0%, transparent 40%),
-                 radial-gradient(circle at 0% 100%, rgba(96, 165, 250, 0.05) 0%, transparent 40%);
+     display: none;
    }
    .hero-container { position: relative; z-index: 1; align-items: center; }
    
    .hero-badge {
-     display: inline-block; padding: 0.5rem 1rem; background: rgba(59, 130, 246, 0.1);
+     display: inline-block; padding: 0.5rem 1rem; background: rgba(197, 160, 89, 0.15);
      color: var(--secondary-color); border-radius: var(--br-full);
      font-weight: 600; font-size: 0.875rem; margin-bottom: 1.5rem;
    }
    
-   .hero-title { font-size: 4rem; line-height: 1.1; margin-bottom: 1.5rem; }
-   .hero-subtitle { font-size: 1.25rem; color: var(--text-light); max-width: 500px; margin-bottom: 2.5rem; }
+   .hero-title { font-size: 4rem; line-height: 1.1; margin-bottom: 1.5rem; color: var(--white); }
+   .hero-subtitle { font-size: 1.25rem; color: #E2E8F0; max-width: 500px; margin-bottom: 2.5rem; }
    .hero-buttons { display: flex; gap: 1rem; }
    
    /* Floating CRM Mockup */
