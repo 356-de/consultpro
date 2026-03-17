@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In | ConsultPro Agency</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-page">
+
+  <div class="auth-container">
+    <div class="auth-card reveal">
+      <a href="index.html" class="logo auth-logo text-center mb-4">
+        <i class="fa-solid fa-chart-line"></i> Consult<span>Pro</span>
+      </a>
+      <h2 class="auth-title text-center text-gradient">Welcome Back</h2>
+      <p class="auth-subtitle text-center mb-4 text-light">Log in to your CRM dashboard</p>
+
+      <form class="premium-form auth-form">
+        <button type="button" class="btn btn-secondary btn-full btn-oauth mb-3">
+          <i class="fa-brands fa-google text-primary"></i> Continue with Google
+        </button>
+        <button type="button" class="btn btn-secondary btn-full btn-oauth mb-4">
+          <i class="fa-brands fa-microsoft text-blue"></i> Continue with Microsoft
+        </button>
+
+        <div class="auth-divider">
+          <span>or sign in with email</span>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Business Email</label>
+          <input type="email" id="email" required placeholder="john@company.com">
+        </div>
+        
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required placeholder="••••••••">
+        </div>
+
+        <div class="auth-options mb-3">
+          <label class="checkbox-label">
+            <input type="checkbox"> Remember me
+          </label>
+          <a href="#" class="forgot-link text-blue">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full mb-3">Log In</button>
+        
+        <p class="text-center text-light auth-switch">Don't have an account? <a href="signup.html" class="text-blue">Sign Up</a></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
