@@ -3,390 +3,444 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Expert Consulting Solutions for Smarter Business Growth - Strategy, CRM, and Analytics.">
-  <title>ConsultPro Agency | Premium Business Consulting</title>
-  <link rel="stylesheet" href="styles.css">
-  <!-- Include FontAwesome for icons -->
+  <title>ConsultPro Agency | High-End Consulting & SaaS Solutions</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Navigation -->
+  <!-- Navbar -->
   <nav class="navbar" id="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="logo">
-        <i class="fa-solid fa-chart-line"></i> Consult<span>Pro</span>
+      <a href="#" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-chart-pie"></i></div>
+        Consult<span>Pro</span>
       </a>
       
-      <div class="nav-menu" id="nav-menu">
-        <ul class="nav-links">
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#services" class="nav-link">Services</a></li>
-          <li><a href="#demo" class="nav-link">CRM Demo</a></li>
-          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        
-
-      <div class="nav-actions desktop-actions">
-        <a href="login.html" class="btn btn-secondary">Log In</a>
-        <a href="signup.html" class="btn btn-primary">Get Started</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#crm">CRM</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary">Get Consultation</a>
       </div>
 
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+      <button class="mobile-menu-btn">
         <i class="fa-solid fa-bars"></i>
       </button>
     </div>
   </nav>
 
   <!-- Hero Section -->
-  <header class="hero" id="hero">
-    <div class="hero-bg-shapes">
-      <div class="shape shape-1"></div>
-      <div class="shape shape-2"></div>
-    </div>
-    <div class="container hero-container grid-2-col">
-      <div class="hero-content reveal">
-        <div class="badge">Trusted by 500+ Enterprises</div>
-        <h1 class="hero-title">Expert Consulting Solutions for <span class="text-gradient">Smarter Business Growth</span></h1>
-        <p class="hero-subtitle">Strategic consulting, CRM integration, and data-driven insights to help businesses scale with confidence.</p>
-        <div class="hero-cta">
-          <a href="#contact" class="btn btn-primary btn-lg">Get a Free Consultation</a>
-          <a href="#services" class="btn btn-secondary btn-lg">Explore Our Services</a>
-        </div>
-        <div class="hero-trust">
-          <div class="trust-item"><i class="fa-solid fa-check-circle"></i> Strategy-First</div>
-          <div class="trust-item"><i class="fa-solid fa-check-circle"></i> CRM-Driven</div>
-          <div class="trust-item"><i class="fa-solid fa-check-circle"></i> Scalable</div>
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes"></div>
+    <div class="container hero-container grid-2">
+      
+      <div class="hero-content reveal fade-up">
+        <div class="hero-badge">Next-Gen Consulting Platform</div>
+        <h1 class="hero-title">Transform Your Business with <span class="text-gradient">Strategy & Smart Systems</span></h1>
+        <p class="hero-subtitle">We combine consulting expertise with CRM-driven solutions to help businesses scale faster and smarter.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary btn-lg">Get Free Consultation</a>
+          <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
         </div>
       </div>
-      <div class="hero-image-wrapper reveal delay-1">
-        <!-- Mock dashboard image or graphical representation -->
-        <img src="images/hero.png" alt="ConsultPro Agency Business Strategy" className="hero-dashboard-image" style="border-radius: var(--br-lg); box-shadow: var(--shadow-xl); transform: perspective(1000px) rotateY(-5deg) rotateX(5deg); transition: transform 0.5s ease;" onmouseover="this.style.transform='perspective(1000px) rotateY(0deg) rotateX(0deg)'" onmouseout="this.style.transform='perspective(1000px) rotateY(-5deg) rotateX(5deg)'">
-      </div>
-    </div>
-  </header>
 
-  <!-- About Us Section -->
-  <section class="about section-bg-light" id="about">
-    <div class="container grid-2-col align-center">
-      <div class="about-image reveal">
-        <div class="about-img-box">
-          <div class="img-placeholder">
-            <i class="fa-solid fa-handshake"></i>
+      <div class="hero-visual reveal slide-left delay-2">
+        <!-- Floating CRM Dashboard Mockup -->
+        <div class="crm-mockup float-animation">
+          <div class="mockup-header">
+            <div class="window-controls"><span></span><span></span><span></span></div>
+            <div class="mockup-title">ConsultPro Dashboard</div>
           </div>
-          <div class="experience-badge">
-            <strong>10+</strong>
-            <span>Years of Excellence</span>
+          <div class="mockup-body">
+            <div class="mockup-grid">
+              
+              <div class="m-card">
+                <div class="m-icon leads-icon"><i class="fa-solid fa-filter"></i></div>
+                <div class="m-data">
+                  <span>Total Leads</span>
+                  <strong>1,492</strong>
+                </div>
+              </div>
+
+              <div class="m-card">
+                <div class="m-icon cr-icon"><i class="fa-solid fa-bolt"></i></div>
+                <div class="m-data">
+                  <span>Conversion Rate</span>
+                  <strong>24.8%</strong>
+                </div>
+              </div>
+
+              <div class="m-card">
+                <div class="m-icon clients-icon"><i class="fa-solid fa-users"></i></div>
+                <div class="m-data">
+                  <span>Active Clients</span>
+                  <strong>312</strong>
+                </div>
+              </div>
+
+              <div class="m-card chart-card">
+                <div class="m-data">
+                  <span>Revenue Growth</span>
+                  <strong class="text-green">+34.5%</strong>
+                </div>
+                <div class="mini-chart">
+                  <div class="bar h-40"></div>
+                  <div class="bar h-60"></div>
+                  <div class="bar h-30"></div>
+                  <div class="bar h-80"></div>
+                  <div class="bar h-100"></div>
+                  <div class="bar h-70"></div>
+                </div>
+              </div>
+              
+            </div>
           </div>
         </div>
       </div>
-      <div class="about-content reveal delay-1">
-        <h2 class="section-title">We build strategies that <span class="text-gradient">drive results</span>.</h2>
-        <p class="mb-3 text-light">ConsultPro Agency helps businesses grow through clear strategy and intelligent systems. We combine consulting expertise with CRM-powered workflows to deliver measurable results.</p>
+      
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section-padding" id="about">
+    <div class="container grid-2 align-center">
+      
+      <!-- Text Left -->
+      <div class="about-content reveal slide-right">
+        <h2 class="section-title">Who We Are</h2>
+        <p class="section-desc">ConsultPro Agency is a modern consulting firm combining strategy, CRM systems, and data insights to deliver measurable results.</p>
         
-        <div class="about-features grid-2-col mb-4">
-          <div class="feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-bullseye"></i></div>
-            <h4>Mission</h4>
-            <p>Practical, data-backed consulting</p>
+        <div class="about-cards">
+          <div class="a-card">
+            <div class="a-icon"><i class="fa-solid fa-flag"></i></div>
+            <h4>Our Mission</h4>
+            <p>Empowering businesses with practical, data-driven strategies.</p>
           </div>
-          <div class="feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-rocket"></i></div>
-            <h4>Vision</h4>
-            <p>Scalable growth for modern business</p>
+          <div class="a-card">
+            <div class="a-icon"><i class="fa-solid fa-eye"></i></div>
+            <h4>Our Vision</h4>
+            <p>To become a trusted partner delivering measurable success.</p>
           </div>
         </div>
 
-        <ul class="check-list">
-          <li><i class="fa-solid fa-check text-blue"></i> CRM-focused workflow optimization</li>
-          <li><i class="fa-solid fa-check text-blue"></i> Data-driven decision making framework</li>
-          <li><i class="fa-solid fa-check text-blue"></i> Business-first approach to technology</li>
+        <ul class="feature-list">
+          <li><i class="fa-solid fa-check-circle"></i> Data-driven strategies</li>
+          <li><i class="fa-solid fa-check-circle"></i> CRM-integrated solutions</li>
+          <li><i class="fa-solid fa-check-circle"></i> Scalable business systems</li>
+          <li><i class="fa-solid fa-check-circle"></i> Results-focused execution</li>
         </ul>
       </div>
+
+      <!-- Image Right with floating stats -->
+      <div class="about-visual reveal slide-left delay-2">
+        <div class="visual-wrapper">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Consulting Team" class="main-img">
+          
+          <div class="floating-stat stat-1 float-slow">
+            <div class="stat-icon"><i class="fa-solid fa-building"></i></div>
+            <div class="stat-info">
+              <span class="counter" data-target="500">0</span><strong>+</strong>
+              <p>Clients</p>
+            </div>
+          </div>
+
+          <div class="floating-stat stat-2 float-slow-reverse">
+            <div class="stat-icon"><i class="fa-solid fa-trophy"></i></div>
+            <div class="stat-info">
+              <span class="counter" data-target="98">0</span><strong>%</strong>
+              <p>Success Rate</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
   <!-- Services Section -->
-  <section class="services" id="services">
+  <section class="services section-padding bg-light" id="services">
     <div class="container">
-      <div class="section-header reveal">
-        <h2 class="section-title">Our Premium <span class="text-gradient">Services</span></h2>
-        <p class="section-subtitle">Comprehensive solutions designed to integrate seamlessly and accelerate your growth.</p>
+      <div class="section-header text-center reveal fade-up">
+        <h2 class="section-title">Our Premium Services</h2>
+        <p class="section-subtitle">Scalable, enterprise-grade solutions tailored for modern business growth.</p>
       </div>
 
       <div class="services-grid">
-        <!-- Service Card 1 -->
-        <div class="service-card reveal">
-          <div class="service-icon"><i class="fa-solid fa-chess-knight"></i></div>
-          <h3 class="service-title">Business Strategy Consulting</h3>
-          <p class="service-desc">Market analysis, comprehensive growth planning, and execution-focused strategies tailoring specifically to your sector.</p>
+        <div class="service-card reveal fade-up">
+          <div class="s-icon"><i class="fa-solid fa-chess-knight"></i></div>
+          <h3>Business Strategy</h3>
+          <p>Market analysis, comprehensive growth planning, and execution-focused strategies tailoring specifically to your sector.</p>
         </div>
-        <!-- Service Card 2 -->
-        <div class="service-card reveal delay-1">
-          <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
-          <h3 class="service-title">CRM Solutions & Integration</h3>
-          <p class="service-desc">Lead tracking, scalable client management, and full sales pipeline automation for increased efficiency.</p>
+
+        <div class="service-card reveal fade-up delay-1">
+          <div class="s-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <h3>CRM Integration</h3>
+          <p>Lead tracking, scalable client management, and full sales pipeline automation for increased efficiency.</p>
         </div>
-        <!-- Service Card 3 -->
-        <div class="service-card reveal delay-2">
-          <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
-          <h3 class="service-title">Digital Transformation</h3>
-          <p class="service-desc">Complete workflow optimization, automation implementation, and deployment of scalable systems.</p>
+
+        <div class="service-card reveal fade-up delay-2">
+          <div class="s-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Digital Transformation</h3>
+          <p>Complete workflow optimization, automation implementation, and deployment of scalable systems.</p>
         </div>
-        <!-- Service Card 4 -->
-        <div class="service-card reveal">
-          <div class="service-icon"><i class="fa-solid fa-chart-pie"></i></div>
-          <h3 class="service-title">Data & Business Analytics</h3>
-          <p class="service-desc">Interactive dashboards, KPI tracking, automated reporting, and actionable performance insights.</p>
+
+        <div class="service-card reveal fade-up">
+          <div class="s-icon"><i class="fa-solid fa-chart-pie"></i></div>
+          <h3>Data Analytics</h3>
+          <p>Interactive dashboards, KPI tracking, automated reporting, and actionable performance insights.</p>
         </div>
-        <!-- Service Card 5 -->
-        <div class="service-card reveal delay-1">
-          <div class="service-icon"><i class="fa-solid fa-users-cog"></i></div>
-          <h3 class="service-title">Client & Operations Mgmt</h3>
-          <p class="service-desc">Streamlined client onboarding systems, operational efficiency, and resource allocation.</p>
+
+        <div class="service-card reveal fade-up delay-1">
+          <div class="s-icon"><i class="fa-solid fa-users-cog"></i></div>
+          <h3>Operations Management</h3>
+          <p>Streamlined client onboarding systems, operational efficiency, and resource allocation.</p>
         </div>
-        <!-- Service Card 6 -->
-        <div class="service-card reveal delay-2">
-          <div class="service-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
-          <h3 class="service-title">Custom Consulting</h3>
-          <p class="service-desc">Tailored, dynamic solutions constructed from the ground up based on your unique business needs.</p>
+
+        <div class="service-card reveal fade-up delay-2">
+          <div class="s-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+          <h3>Custom Solutions</h3>
+          <p>Tailored, dynamic solutions constructed from the ground up based on your unique business needs.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Why Choose Us & Case Studies -->
-  <section class="why-us section-bg-dark" id="why-us">
-    <div class="container">
-      <div class="section-header reveal light-text">
-        <h2 class="section-title">Why <span class="text-gradient-light">Choose Us</span></h2>
-        <p class="section-subtitle">The preferred partner for enterprise-grade scalable growth.</p>
-      </div>
-      
-      <div class="metrics-row reveal delay-1">
-        <div class="metric"><h3 class="counter" data-target="150">0</h3><span>Experienced Consultants</span></div>
-        <div class="metric"><h3 class="counter" data-target="98">0</h3><span>% CRM Success Rate</span></div>
-        <div class="metric"><h3 class="counter" data-target="25">0</h3><span>Data Models Built</span></div>
-        <div class="metric"><h3 class="counter" data-target="100">0</h3><span>% Business-Focused Execution</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CRM Demo Preview Section -->
-  <section class="crm-demo" id="demo">
-    <div class="container text-center reveal">
+  <!-- CRM Showcase Section -->
+  <section class="crm-showcase section-padding" id="crm">
+    <div class="container text-center reveal fade-up">
       <div class="section-header">
-        <h2 class="section-title">Experience Our <span class="text-gradient">CRM Integration</span></h2>
-        <p class="section-subtitle">Real-world business functionality at your fingertips.</p>
+        <h2 class="section-title">Intelligent CRM Integration</h2>
+        <p class="section-subtitle">Experience our enterprise-level dashboards designed to accelerate your workflow.</p>
       </div>
 
-      <div class="dashboard-preview reveal delay-1">
-        <div class="dash-sidebar">
-          <div class="dash-user">
-            <div class="avatar"></div>
-            <div class="user-info">
-              <div class="name">Admin Panel</div>
-              <div class="role">ConsultPro Demo</div>
-            </div>
-          </div>
-          <ul class="dash-menu">
-            <li class="active"><i class="fa-solid fa-chart-line"></i> Dashboard</li>
-            <li><i class="fa-solid fa-filter"></i> Leads <span class="badge-sm">12</span></li>
-            <li><i class="fa-solid fa-users"></i> Clients</li>
-            <li><i class="fa-solid fa-bolt"></i> Automations</li>
-          </ul>
-        </div>
-        <div class="dash-main">
-          <div class="dash-header">
-            <h4>Overview Overview</h4>
-            <button class="btn btn-primary btn-sm">Add Lead</button>
-          </div>
-          <div class="dash-stats">
-            <div class="d-stat-card">
-              <span class="d-label">Leads Captured</span>
-              <h3 class="d-value">842</h3>
-            </div>
-            <div class="d-stat-card">
-              <span class="d-label">Active Clients</span>
-              <h3 class="d-value">325</h3>
-            </div>
-            <div class="d-stat-card">
-              <span class="d-label">Conversion Rate</span>
-              <h3 class="d-value">38.6%</h3>
-            </div>
-          </div>
-          <div class="dash-list">
-            <div class="d-list-header">Automated Follow-ups</div>
-            <div class="d-list-item">
-              <div class="li-icon"><i class="fa-solid fa-envelope"></i></div>
-              <div class="li-info">
-                <strong>Welcome Sequence</strong>
-                <span>Sent to 45 leads today</span>
-              </div>
-              <div class="li-status success">Active</div>
-            </div>
-            <div class="d-list-item">
-              <div class="li-icon"><i class="fa-solid fa-phone"></i></div>
-              <div class="li-info">
-                <strong>Post-Consultation Call</strong>
-                <span>Scheduled for 12 clients</span>
-              </div>
-              <div class="li-status pending">Pending</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="testimonials section-bg-light" id="testimonials">
-    <div class="container">
-      <div class="section-header reveal">
-        <h2 class="section-title">Client <span class="text-gradient">Success Stories</span></h2>
-        <p class="section-subtitle">Hear from the businesses that scaled with ConsultPro.</p>
-      </div>
-      
-      <div class="testimonials-grid">
-        <div class="testimonial-card reveal">
-          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
-          <p class="t-text">"ConsultPro completely transformed our sales pipeline. Their CRM integration strategy doubled our conversion rate in just 3 months."</p>
-          <div class="t-author">
-            <div class="t-avatar"><img src="https://ui-avatars.com/api/?name=Sarah+Jenkins&background=random" alt="Sarah"></div>
-            <div class="t-info">
-              <strong>Sarah Jenkins</strong>
-              <span>CEO, TechFlow Solutions</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card reveal delay-1">
-          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
-          <p class="t-text">"The data-driven insights provided by their consultants allowed us to identify operational bottlenecks and scale efficiently."</p>
-          <div class="t-author">
-            <div class="t-avatar"><img src="https://ui-avatars.com/api/?name=David+Chen&background=random" alt="David"></div>
-            <div class="t-info">
-              <strong>David Chen</strong>
-              <span>COO, NexaLogistics</span>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card reveal delay-2">
-          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
-          <p class="t-text">"A truly business-first approach. They didn't just give us software; they rebuilt our entire strategic foundation for future growth."</p>
-          <div class="t-author">
-            <div class="t-avatar"><img src="https://ui-avatars.com/api/?name=Emma+Roberts&background=random" alt="Emma"></div>
-            <div class="t-info">
-              <strong>Emma Roberts</strong>
-              <span>Founder, Elevate Retail</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact & Lead Capture -->
-  <section class="contact" id="contact">
-    <div class="container grid-2-col align-start">
-      <div class="contact-info reveal">
-        <h2 class="section-title">Ready to <span class="text-gradient">Scale?</span></h2>
-        <p class="mb-4 text-light">Get a free consultation and discover how our strategies and CRM integrations can transform your business operations.</p>
+      <div class="crm-showcase-ui reveal fade-up delay-1 tilt-effect">
         
-        <div class="contact-methods">
-          <div class="method">
-            <div class="m-icon"><i class="fa-solid fa-location-dot"></i></div>
-            <div class="m-text">
-              <strong>Headquarters</strong>
-              <span>1200 Enterprise Way, Suite 400<br>San Francisco, CA 94103</span>
+        <div class="crm-top-bar">
+          <div class="crm-logo">ConsultPro CRM</div>
+          <div class="crm-user"><img src="https://ui-avatars.com/api/?name=Admin&background=1E3A8A&color=fff" alt="User"></div>
+        </div>
+
+        <div class="crm-main-content">
+          <!-- Live Stats Row -->
+          <div class="crm-stats-row">
+            <div class="crm-stat-box">
+              <span class="c-label">Total Leads</span>
+              <div class="c-val counter" data-target="1240">0</div>
+            </div>
+            <div class="crm-stat-box">
+              <span class="c-label">Conversion Rate</span>
+              <div class="c-val"><span class="counter" data-target="32">0</span>%</div>
+            </div>
+            <div class="crm-stat-box">
+              <span class="c-label">Active Clients</span>
+              <div class="c-val counter" data-target="89">0</div>
+            </div>
+            <div class="crm-stat-box highlight-box">
+              <span class="c-label">YoY Growth</span>
+              <div class="c-val text-green">+<span class="counter" data-target="24">0</span>%</div>
             </div>
           </div>
-          <div class="method">
-            <div class="m-icon"><i class="fa-solid fa-phone"></i></div>
-            <div class="m-text">
-              <strong>Phone</strong>
-              <span>+1 (800) 555-0199</span>
+
+          <!-- Big Chart Area Placeholder -->
+          <div class="crm-chart-area">
+            <div class="chart-header">
+              <h4>Revenue Analytics</h4>
+              <div class="chart-filters">
+                <span class="active">1W</span>
+                <span>1M</span>
+                <span>1Y</span>
+              </div>
+            </div>
+            <div class="chart-body">
+              <div class="complex-chart">
+                <!-- SVG styled lines via CSS for effect -->
+                <svg viewBox="0 0 100 30" preserveAspectRatio="none">
+                  <path d="M0,30 L10,25 L20,28 L30,15 L40,20 L50,10 L60,15 L70,5 L80,10 L90,2 L100,5 L100,30 Z" class="chart-area-fill"></path>
+                  <path d="M0,30 L10,25 L20,28 L30,15 L40,20 L50,10 L60,15 L70,5 L80,10 L90,2 L100,5" class="chart-line"></path>
+                  <circle cx="90" cy="2" r="1.5" class="chart-point"></circle>
+                </svg>
+              </div>
             </div>
           </div>
-          <div class="method">
-            <div class="m-icon"><i class="fa-solid fa-envelope"></i></div>
-            <div class="m-text">
-              <strong>Email</strong>
-              <span>hello@consultpro.agency</span>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials section-padding bg-light" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center reveal fade-up">
+        <h2 class="section-title">Trusted By Leaders</h2>
+        <p class="section-subtitle">See what our enterprise clients have to say about our solutions.</p>
+      </div>
+
+      <div class="testimonials-carousel reveal fade-up delay-1">
+        <div class="t-cards-container">
+          
+          <div class="t-card">
+            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="t-quote">"ConsultPro Agency transformed our chaotic operations into a streamlined, CRM-driven machine. Outstanding results."</p>
+            <div class="t-author">
+              <img src="https://ui-avatars.com/api/?name=Sarah+Jenkins&background=random" alt="Sarah J.">
+              <div class="t-info">
+                <strong>Sarah Jenkins</strong>
+                <span>CEO, TechFlow Inc</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="t-quote">"Their strategic approach completely changed how we handle growth. We scaled faster in 6 months than the previous 2 years."</p>
+            <div class="t-author">
+              <img src="https://ui-avatars.com/api/?name=David+Chen&background=random" alt="David C.">
+              <div class="t-info">
+                <strong>David Chen</strong>
+                <span>COO, NexaLogistics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p class="t-quote">"The data analytics dashboards they implemented gave us unprecedented clarity into our revenue pipelines."</p>
+            <div class="t-author">
+              <img src="https://ui-avatars.com/api/?name=Emma+Roberts&background=random" alt="Emma R.">
+              <div class="t-info">
+                <strong>Emma Roberts</strong>
+                <span>Founder, Elevate Retail</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section-padding" id="contact">
+    <div class="container grid-2">
+      
+      <div class="contact-info reveal slide-right">
+        <h2 class="section-title">Ready to Scale Your Business?</h2>
+        <p class="section-desc mb-4">Get in touch with our experts to discuss how we can build a scalable strategy and CRM solution for you.</p>
+        
+        <div class="contact-details">
+          <div class="c-item">
+            <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="c-text">
+              <span>Email Us</span>
+              <strong>hello@consultpro.agency</strong>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="c-text">
+              <span>Call Us</span>
+              <strong>+1 (800) 555-0199</strong>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="c-text">
+              <span>Headquarters</span>
+              <strong>San Francisco, CA</strong>
             </div>
           </div>
         </div>
       </div>
-      
-      <div class="contact-form-wrapper reveal delay-1">
-        <form id="leadForm" class="premium-form">
-          <h3 class="form-title">Request a Consultation</h3>
+
+      <div class="contact-form-wrapper reveal slide-left delay-1">
+        <form class="glass-form">
+          <h3>Request a Consultation</h3>
           <div class="input-group">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" required placeholder="John Doe">
+            <label>Full Name</label>
+            <input type="text" placeholder="John Doe" required>
           </div>
           <div class="input-group">
-            <label for="email">Business Email</label>
-            <input type="email" id="email" required placeholder="john@company.com">
+            <label>Work Email</label>
+            <input type="email" placeholder="john@company.com" required>
           </div>
           <div class="input-group">
-            <label for="company">Company Name</label>
-            <input type="text" id="company" placeholder="Acme Corp">
+            <label>Company Name</label>
+            <input type="text" placeholder="Acme Corp">
           </div>
           <div class="input-group">
-            <label for="message">How can we help?</label>
-            <textarea id="message" rows="4" required placeholder="Tell us about your business challenges..."></textarea>
+            <label>Message</label>
+            <textarea rows="4" placeholder="How can we help your business grow?" required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fa-solid fa-arrow-right"></i></button>
         </form>
       </div>
+
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="logo footer-logo">
-          <i class="fa-solid fa-chart-line"></i> Consult<span>Pro</span>
-        </a>
-        <p class="footer-desc">Professional consulting firm specializing in business strategy, CRM integration, and digital transformation.</p>
-        <div class="social-links">
+    <div class="container grid-4">
+      <div class="f-brand">
+        <div class="logo">
+          <div class="logo-icon"><i class="fa-solid fa-chart-pie"></i></div>
+          Consult<span>Pro</span>
+        </div>
+        <p>Premium consulting and SaaS integration for modern enterprises.</p>
+        <div class="socials">
           <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
           <a href="#"><i class="fa-brands fa-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
         </div>
       </div>
       
-      <div class="footer-links">
-        <h4>Services</h4>
+      <div class="f-links">
+        <h4>Solutions</h4>
         <ul>
           <li><a href="#">Business Strategy</a></li>
-          <li><a href="#">CRM Solutions</a></li>
-          <li><a href="#">Digital Transformation</a></li>
+          <li><a href="#">CRM Systems</a></li>
           <li><a href="#">Data Analytics</a></li>
+          <li><a href="#">Digital Transform</a></li>
         </ul>
       </div>
 
-      <div class="footer-links">
+      <div class="f-links">
         <h4>Company</h4>
         <ul>
           <li><a href="#about">About Us</a></li>
-          <li><a href="#demo">Integration Demo</a></li>
-          <li><a href="#">Case Studies</a></li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Careers</a></li>
         </ul>
       </div>
 
-      <div class="footer-links">
+      <div class="f-links">
         <h4>Legal</h4>
         <ul>
           <li><a href="#">Privacy Policy</a></li>
           <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Security</a></li>
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bottom text-center">
       <div class="container">
         <p>&copy; 2026 ConsultPro Agency. All rights reserved.</p>
       </div>

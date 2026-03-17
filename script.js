@@ -1,102 +1,97 @@
-// ConsultPro Agency - Main Script logic
+// Navbar Scroll Effect
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) {
+    navbar.classList.add('scrolled');
+  } else {
+    navbar.classList.remove('scrolled');
+  }
+});
 
-document.addEventListener('DOMContentLoaded', () => {
-  // --- Sticky Navigation ---
-  const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-      navbar.classList.add('scrolled');
+// Mobile Menu Toggle
+const menuBtn = document.querySelector('.mobile-menu-btn');
+const navLinks = document.querySelector('.nav-links');
+
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.toggle('active');
+  // Simple inline toggle for demonstration
+  if (navLinks.style.display === 'flex') {
+    navLinks.style.display = 'none';
+  } else {
+    navLinks.style.display = 'flex';
+    navLinks.style.flexDirection = 'column';
+    navLinks.style.position = 'absolute';
+    navLinks.style.top = '100%';
+    navLinks.style.left = '0';
+    navLinks.style.width = '100%';
+    navLinks.style.background = 'rgba(255, 255, 255, 0.95)';
+    navLinks.style.padding = '2rem 0';
+    navLinks.style.boxShadow = '0 10px 20px rgba(0,0,0,0.05)';
+    navLinks.style.gap = '1.5rem';
+  }
+});
+
+// Scroll Reveal Animations Using IntersectionObserver
+const revealElements = document.querySelectorAll('.reveal');
+
+const revealOptions = {
+  threshold: 0.15,
+  rootMargin: "0px 0px -50px 0px"
+};
+
+const revealOnScroll = new IntersectionObserver(function(entries, observer) {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) {
+      return;
     } else {
-      navbar.classList.remove('scrolled');
+      entry.target.classList.add('active');
+      
+      // If the target contains counters, trigger them
+      if (entry.target.classList.contains('crm-showcase-ui') || entry.target.classList.contains('about-visual')) {
+        startCounters(entry.target);
+      }
+      
+      observer.unobserve(entry.target);
     }
   });
+}, revealOptions);
 
-  // --- Mobile Menu Toggle ---
-  const menuToggle = document.getElementById('menu-toggle');
-  const navMenu = document.getElementById('nav-menu');
-  if (menuToggle && navMenu) {
-    menuToggle.addEventListener('click', () => {
-      navMenu.classList.toggle('active');
-    });
+revealElements.forEach(el => {
+  revealOnScroll.observe(el);
+});
 
-    // Close menu when clicking a link
-    const navLinks = navMenu.querySelectorAll('.nav-link');
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        navMenu.classList.remove('active');
-      });
-    });
-  }
-
-  // --- Scroll Reveal Animation ---
-  const revealElements = document.querySelectorAll('.reveal');
-  const revealObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('active');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {
-    threshold: 0.1,
-    rootMargin: "0px 0px -50px 0px"
-  });
-
-  revealElements.forEach(el => {
-    revealObserver.observe(el);
-  });
-
-  // --- Number Counter Animation ---
-  const counters = document.querySelectorAll('.counter');
-  const counterObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const target = entry.target;
-        const countTo = parseInt(target.getAttribute('data-target'), 10);
-        let currentCount = 0;
-        const duration = 2000; // 2 seconds
-        const increment = countTo / (duration / 16); // 60fps
-        
-        const updateCounter = () => {
-          currentCount += increment;
-          if (currentCount < countTo) {
-            target.innerText = Math.ceil(currentCount);
-            requestAnimationFrame(updateCounter);
-          } else {
-            target.innerText = countTo;
-          }
-        };
-        updateCounter();
-        observer.unobserve(target);
-      }
-    });
-  }, { threshold: 0.5 });
+// Number Counter Animation
+function startCounters(parent) {
+  const counters = parent.querySelectorAll('.counter');
+  const speed = 200; // The lower the slower
 
   counters.forEach(counter => {
-    counterObserver.observe(counter);
-  });
-
-  // --- Form Submission Mock ---
-  const leadForm = document.getElementById('leadForm');
-  if (leadForm) {
-    leadForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const btn = leadForm.querySelector('button[type="submit"]');
-      const originalText = btn.innerHTML;
-      btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
-      btn.disabled = true;
+    const animate = () => {
+      const value = +counter.getAttribute('data-target');
+      const data = +counter.innerText.replace(/,/g, '');
       
-      setTimeout(() => {
-        btn.innerHTML = '<i class="fa-solid fa-check"></i> Message Sent!';
-        btn.classList.add('success');
-        leadForm.reset();
-        
-        setTimeout(() => {
-          btn.innerHTML = originalText;
-          btn.disabled = false;
-          btn.classList.remove('success');
-        }, 3000);
-      }, 1500);
-    });
-  }
+      const time = value / speed;
+      if (data < value) {
+        counter.innerText = Math.ceil(data + time).toLocaleString();
+        setTimeout(animate, 20);
+      } else {
+        counter.innerText = value.toLocaleString();
+      }
+    }
+    animate();
+  });
+}
+
+// Check if counters are visible on initial load
+document.addEventListener('DOMContentLoaded', () => {
+  // Trigger any immediately visible elements
+  revealElements.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if(rect.top < window.innerHeight) {
+      el.classList.add('active');
+      if (el.classList.contains('crm-showcase-ui') || el.classList.contains('about-visual')) {
+        startCounters(el);
+      }
+    }
+  });
 });
